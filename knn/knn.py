@@ -99,15 +99,15 @@ knn.fit(X_train_scaled, y_train) # dans le knn ce bout de code ne fait rien en r
 
 y_pred = knn.predict(X_test_scaled)
 
-# 5️⃣ Matrice de confusion
+# Matrice de confusion
 print("Matrice de confusion :")
 print(confusion_matrix(y_test, y_pred))
 
-# 6️⃣ Rapport de classification (précision, rappel, F1-score)
+# Rapport de classification (précision, rappel, F1-score)
 print("\nRapport de classification :")
 print(classification_report(y_test, y_pred, digits=3, zero_division=0))
 
-# 7️⃣ Métriques séparées si tu veux les afficher individuellement
+# Métriques séparées
 precision = precision_score(y_test, y_pred, average='weighted', zero_division=0)
 recall = recall_score(y_test, y_pred, average='weighted', zero_division=0)
 f1 = f1_score(y_test, y_pred, average='weighted', zero_division=0)
@@ -256,15 +256,15 @@ knn.fit(X_train_scaled, y_train)
 
 y_pred = knn.predict(X_test_scaled)
 
-# 5️⃣ Matrice de confusion
+# Matrice de confusion
 print("Matrice de confusion :")
 print(confusion_matrix(y_test, y_pred))
 
-# 6️⃣ Rapport de classification (précision, rappel, F1-score)
+# Rapport de classification (précision, rappel, F1-score)
 print("\nRapport de classification :")
 print(classification_report(y_test, y_pred, digits=3, zero_division=0))
 
-# 7️⃣ Métriques séparées si tu veux les afficher individuellement
+# Métriques séparées
 precision = precision_score(y_test, y_pred, average='weighted', zero_division=0)
 recall = recall_score(y_test, y_pred, average='weighted', zero_division=0)
 f1 = f1_score(y_test, y_pred, average='weighted', zero_division=0)
@@ -381,16 +381,16 @@ print("Score :", knn.score(X_test_scaled_E34, y_test_E34))
 
 y_pred = knn.predict(X_test_scaled_E34)
 
-# 5️⃣ Matrice de confusion
+# Matrice de confusion
 print("Matrice de confusion :")
 cm_E34 = confusion_matrix(y_test_E34, y_pred)
 print(cm_E34)
 
-# 6️⃣ Rapport de classification (précision, rappel, F1-score)
+# Rapport de classification (précision, rappel, F1-score)
 print("\nRapport de classification :")
 print(classification_report(y_test_E34, y_pred, digits=3, zero_division=0))
 
-# 7️⃣ Métriques séparées si tu veux les afficher individuellement
+# Métriques séparées
 precision = precision_score(y_test_E34, y_pred, average='weighted', zero_division=0)
 recall = recall_score(y_test_E34, y_pred, average='weighted', zero_division=0)
 f1 = f1_score(y_test_E34, y_pred, average='weighted', zero_division=0)
@@ -506,16 +506,16 @@ print("Score :", knn.score(X_test_scaled_GFD, y_test_GFD))
 
 y_pred = knn.predict(X_test_scaled_GFD)
 
-# 5️⃣ Matrice de confusion
+# Matrice de confusion
 print("Matrice de confusion :")
 cm_GFD = confusion_matrix(y_test_GFD, y_pred)
 print(cm_GFD)
 
-# 6️⃣ Rapport de classification (précision, rappel, F1-score)
+# Rapport de classification (précision, rappel, F1-score)
 print("\nRapport de classification :")
 print(classification_report(y_test_GFD, y_pred, digits=3, zero_division=0))
 
-# 7️⃣ Métriques séparées si tu veux les afficher individuellement
+# Métriques séparées
 precision = precision_score(y_test_GFD, y_pred, average='weighted', zero_division=0)
 recall = recall_score(y_test_GFD, y_pred, average='weighted', zero_division=0)
 f1 = f1_score(y_test_GFD, y_pred, average='weighted', zero_division=0)
@@ -631,16 +631,16 @@ print("Score :", knn.score(X_test_scaled_F0, y_test_F0))
 
 y_pred = knn.predict(X_test_scaled_F0)
 
-# 5️⃣ Matrice de confusion
+# Matrice de confusion
 print("Matrice de confusion :")
 cm_F0 = confusion_matrix(y_test_F0, y_pred)
 print(cm_F0)
 
-# 6️⃣ Rapport de classification (précision, rappel, F1-score)
+# Rapport de classification (précision, rappel, F1-score)
 print("\nRapport de classification :")
 print(classification_report(y_test_F0, y_pred, digits=3, zero_division=0))
 
-# 7️⃣ Métriques séparées si tu veux les afficher individuellement
+# Métriques séparées
 precision = precision_score(y_test_F0, y_pred, average='weighted', zero_division=0)
 recall = recall_score(y_test_F0, y_pred, average='weighted', zero_division=0)
 f1 = f1_score(y_test_F0, y_pred, average='weighted', zero_division=0)
@@ -757,16 +757,16 @@ print("Score :", knn.score(X_test_scaled_F2, y_test_F2))
 
 y_pred = knn.predict(X_test_scaled_F2)
 
-# 5️⃣ Matrice de confusion
+# Matrice de confusion
 print("Matrice de confusion :")
 cm_F2 = confusion_matrix(y_test_F2, y_pred)
 print(cm_F2)
 
-# 6️⃣ Rapport de classification (précision, rappel, F1-score)
+# Rapport de classification (précision, rappel, F1-score)
 print("\nRapport de classification :")
 print(classification_report(y_test_F2, y_pred, digits=3, zero_division=0))
 
-# 7️⃣ Métriques séparées si tu veux les afficher individuellement
+# Métriques séparées
 precision = precision_score(y_test_F2, y_pred, average='weighted', zero_division=0)
 recall = recall_score(y_test_F2, y_pred, average='weighted', zero_division=0)
 f1 = f1_score(y_test_F2, y_pred, average='weighted', zero_division=0)
@@ -883,16 +883,16 @@ print("Score :", knn.score(X_test_scaled_SA, y_test_SA))
 
 y_pred = knn.predict(X_test_scaled_SA)
 
-# 5️⃣ Matrice de confusion
+# Matrice de confusion
 print("Matrice de confusion :")
 cm_SA = confusion_matrix(y_test_SA, y_pred)
 print(cm_SA)
 
-# 6️⃣ Rapport de classification (précision, rappel, F1-score)
+# Rapport de classification (précision, rappel, F1-score)
 print("\nRapport de classification :")
 print(classification_report(y_test_SA, y_pred, digits=3, zero_division=0))
 
-# 7️⃣ Métriques séparées si tu veux les afficher individuellement
+# Métriques séparées
 precision = precision_score(y_test_SA, y_pred, average='weighted', zero_division=0)
 recall = recall_score(y_test_SA, y_pred, average='weighted', zero_division=0)
 f1 = f1_score(y_test_SA, y_pred, average='weighted', zero_division=0)
