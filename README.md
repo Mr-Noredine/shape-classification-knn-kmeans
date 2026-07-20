@@ -74,7 +74,3 @@ Le détail de la méthodologie, des résultats et de leur interprétation se tro
 - MOHAMMEDI Noureddine
 
 Projet de M1 Informatique, année universitaire 2025-2026, encadré par Laurent Wendling.
-
-## Données et licence
-
-Aucune licence de redistribution n'est fournie avec le projet. Avant de rendre le dépôt public, vérifiez les droits applicables au jeu de données BDshape, au sujet et au rapport. Un dépôt privé est recommandé tant que ce point n'est pas confirmé.
