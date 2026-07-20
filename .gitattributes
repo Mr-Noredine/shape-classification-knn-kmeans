@@ -1,0 +1,9 @@
+* text=auto
+
+*.pdf binary
+*.png binary
+*.pgm binary
+*.csv binary linguist-generated
+
+# Exclut le jeu de données des statistiques de langages GitHub.
+BDshape/** binary linguist-vendored

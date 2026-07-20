@@ -1,0 +1,23 @@
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Caches et fichiers compilés
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Éditeurs et système
+.DS_Store
+.idea/
+.vscode/
+__MACOSX/
+
+# Archives déjà extraites dans BDshape/
+*.zip
+
+# Copies locales identiques du jeu de données central
+kmean/BDshape/
+knn/BDshape/
